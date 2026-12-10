@@ -39,6 +39,11 @@
 
 <h3>2026</h3>
 
+Intuitive Bayesians: Conditional reasoning under
+cognitive load [M. Bourlier, F. Doutrebente, D. Lassiter and <a href="https://paris-reasoning.eu/members/regular/jean-baratgin/">J. Baratgin</a>]
+<br>&#160;&#160;&#160;&#160;&#160;To appear in <em>Memory and Cognition</em>.
+<br>
+
 Truth, acceptability and &quot;truth&quot;: The pragmatics of dependent measures [D. Lassiter &amp; V. Reksnes]
 <br>&#160;&#160;&#160;&#160;&#160;To appear in <em>Semantics and Linguistic Theory (SALT) 36</em>.
 <br>
