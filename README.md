@@ -48,7 +48,7 @@ cognitive load [M. Bourlier, F. Doutrebente, D. Lassiter and <a href="https://pa
 <br>&#160;&#160;&#160;&#160;&#160;To appear in <em>Memory and Cognition</em>.
 <br>
 
-Truth, acceptability and &quot;truth&quot;: The pragmatics of dependent measures [D. Lassiter &amp; V. Reksnes]
+Truth, acceptability and &quot;truth&quot;: The pragmatics of dependent measures [D. Lassiter &amp; <a href="https://www.hf.uio.no/ifikk/english/people/aca/philosophy/temporary/vrreksne/">V. Reksnes</a>]
 <br>&#160;&#160;&#160;&#160;&#160;To appear in <em>Semantics and Linguistic Theory (SALT) 36</em>.
 <br>
 
