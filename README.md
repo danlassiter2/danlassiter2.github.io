@@ -40,7 +40,7 @@
 <h3>2026</h3>
 
 <a href="https://github.com/danlassiter2/danlassiter2.github.io/raw/master/papers/Lassiter-ps-domain-restriction-trivalence-preprint.pdf">Presupposition, domain restriction, and trivalent conditionals</a>
-<br>&#160;&#160;&#160;&#160;&#160;Preprint, to appear in <em>Proceedings of <a href="https://lenls.github.io/lenls22/">Logic &amp; Engineering of Natural Language Semantics 22</a></em>.
+<br>&#160;&#160;&#160;&#160;&#160;To appear in <em>Proceedings of <a href="https://lenls.github.io/lenls22/">Logic &amp; Engineering of Natural Language Semantics 22</a></em>.
 <br>
 
 Intuitive Bayesians: Conditional reasoning under
